@@ -8,12 +8,12 @@ author: Syncfusion Inc
 dependencies:
   apm:
     - syncfusion/maui-ui-components-skills
-    - syncfusion/pdf-viewer-sdk-skills/syncfusion-maui-pdf-viewer
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-word
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-pdf
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-powerpoint
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-excel
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-pdf-to-image
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-calculate
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-markdown
-    - syncfusion/document-sdk-skills/syncfusion-dotnet-smart-data-extraction
+    - syncfusion/pdf-viewer-sdk-skills/skills/syncfusion-maui-pdf-viewer
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-word
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-pdf
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-powerpoint
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-excel
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-pdf-to-image
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-calculate
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-markdown
+    - syncfusion/document-sdk-skills/skills/syncfusion-dotnet-smart-data-extraction
